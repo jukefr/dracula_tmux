@@ -1,60 +1,37 @@
-# Dracula for [tmux](https://github.com/tmux/tmux/wiki)
+# [dracula_tmux](https://code.juke.fr/kay/dracula_tmux)
+custom fork of dracula/tmux
 
-> A dark theme for [tmux](https://github.com/tmux/tmux/wiki)
+in your tmux config
 
-![Screenshot](./screenshot.png)
 
-## Install
+```conf
+set -g @plugin 'https://code.juke.fr/kay/dracula_tmux'
+set -g @dracula-plugins "cpu-usage ram-usage"
+set -g @dracula-show-powerline false
+set -g @dracula-show-left-sep 
+set -g @dracula-show-right-sep 
+set -g @dracula-show-flags true
+set -g @dracula-show-left-icon session
+set -g @dracula-cpu-usage-label "󰊚 "
+set -g @dracula-ram-usage-label " "
+```
 
-All instructions can be found at [draculatheme.com/tmux](https://draculatheme.com/tmux).
 
-## Configuration
+## Development
 
-Configuration and options can be found at [draculatheme.com/tmux](https://draculatheme.com/tmux).
+To clone the repository locally:
 
-## Features
+```bash
+$ git clone https://code.juke.fr/kay/dracula_tmux.git
+```
 
-- Support for powerline
-- Day, date, time, timezone
-- Current location based on network with temperature and forecast icon (if available)
-- Network connection status, bandwidth and SSID
-- Git branch and status
-- Battery percentage and AC power connection status
-- Refresh rate control
-- CPU usage (percentage or load average)
-- RAM usage
-- GPU usage
-- Custom status texts from external scripts
-- GPU VRAM usage
-- GPU power draw
-- Color code based on if prefix is active or not
-- List of windows with current window highlighted
-- When prefix is enabled smiley face turns from green to yellow
-- When charging, 'AC' is displayed
-- If forecast information is available, a ☀, ☁, ☂, or ❄ unicode character corresponding with the forecast is displayed alongside the temperature
-- Spotify playback (needs the tool spotify-tui installed)
-- Current kubernetes context
-- Current working directory of tmux pane
+## Contributing
 
-## Compatibility
+Feel free to contact via the email bellow with a patch or anything.
 
-Compatible with macOS and Linux. Tested on tmux 3.1b
-FreeBSD compatibility is in development
+### Issues
+Open new issues by mailing [issues+dracula_tmux@juke.fr](mailto:issues+dracula_tmux@juke.fr)
 
-## Team
+---
+beep boop
 
-This theme is maintained by the following person(s) and a bunch of [awesome contributors](https://github.com/dracula/tmux/graphs/contributors).
-
-| [![Dane Williams](https://avatars2.githubusercontent.com/u/22798229?s=70&v=4",)](https://github.com/danerwilliams) | [![Ethan Edwards](https://avatars1.githubusercontent.com/u/60861925?s=70&v=4)](https://github.com/ethancedwards8) |
-| ------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- |
-| [Dane Williams](https://github.com/danerwilliams)                                                                  | [Ethan Edwards](https://github.com/ethancedwards8)                                                                |
-
-## Community
-
-- [Twitter](https://twitter.com/draculatheme) - Best for getting updates about themes and new stuff.
-- [GitHub](https://github.com/dracula/dracula-theme/discussions) - Best for asking questions and discussing issues.
-- [Discord](https://draculatheme.com/discord-invite) - Best for hanging out with the community.
-
-## License
-
-[MIT License](./LICENSE)
