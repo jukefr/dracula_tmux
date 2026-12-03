@@ -1,6 +1,11 @@
 # [dracula_tmux](https://code.juke.fr/kay/dracula_tmux)
 custom fork of dracula/tmux
 
+![tmux](https://img.shields.io/badge/tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+[![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/jukefr/dracula_tmux/blob/main/LICENSE)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
+
 in your tmux config
 
 
